@@ -1,0 +1,24 @@
+# Secrets - NEVER commit!
+.env
+*.env
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.venv/
+venv/
+
+# Local runtime databases & caches
+qdrant_storage/
+data/orders.db
+data/orders.db-journal
+data/orders.db-wal
+data/bitext_raw/
+
+# Temporary files
+*.log
+.DS_Store
+Thumbs.db
